@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Fitness - Thoát Khỏi Ma Trận, Trở Thành Neo Của Đời Mình</title>
+    <meta name="description" content="Tập luyện tại nhà, phát triển bản thân, truyền động lực kiểu Andrew Tate. Chọn viên thuốc đỏ và thay đổi cuộc đời!">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #000; color: #fff; font-family: 'Montserrat', sans-serif; }
+        .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
+        .tate-style { font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
+        .pill-button { transition: transform 0.3s; }
+        .pill-button:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body class="bg-black">
+
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-black bg-opacity-80 py-4 z-10">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <h1 class="text-2xl font-bold text-red-600">Matrix Fitness</h1>
+            <nav>
+                <a href="#home" class="mx-2 text-white hover:text-red-600">Trang Chủ</a>
+                <a href="#red-pill" class="mx-2 text-white hover:text-red-600">Viên Thuốc Đỏ</a>
+                <a href="#ebook" class="mx-2 text-white hover:text-red-600">Mua Giáo Án</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section (Trang Chủ) -->
+    <section id="home" class="h-screen flex items-center justify-center parallax" style="background-image: url('https://source.unsplash.com/random/1920x1080/?matrix,neo');">
+        <div class="text-center px-4">
+            <h2 class="text-5xl tate-style mb-4">Nghe Này, Anh Em Trẻ!</h2>
+            <p class="text-xl max-w-2xl mx-auto leading-relaxed">
+                Tao là Andrew Tate của Việt Nam đây. Mày đang sống trong ma trận – một cuộc đời tầm thường, lười biếng, nghiện game, fast food, và những giấc mơ chết yểu. Tao thấy mày, ngồi đó với cái bụng bia, tài khoản ngân hàng trống rỗng, và không có cô gái nào thèm nhìn. Nhưng tao biết mày muốn hơn thế. Mày muốn cơ bắp săn chắc, sự tự tin ngút trời, và trở thành ông chủ của cuộc đời mình. Như Neo trong Matrix, mày có cơ hội thức tỉnh. Tập luyện không phải là option, nó là mệnh lệnh. Kỷ luật là tự do. Tao sẽ truyền lửa cho mày, dạy mày cách xây dựng body tại nhà, phát triển bản thân từ zero thành hero. Nhưng cuối cùng, lựa chọn là của mày...
+            </p>
+            <p class="text-3xl tate-style mt-8">BẠN SẼ LỰA CHỌN VIÊN THUỐC MÀU XANH HAY ĐỎ?</p>
+            <div class="mt-6 flex justify-center space-x-4">
+                <button onclick="choosePill('blue')" class="pill-button bg-blue-600 text-white px-6 py-3 rounded-full font-bold">Viên Xanh (Ở Lại Ma Trận)</button>
+                <button onclick="choosePill('red')" class="pill-button bg-red-600 text-white px-6 py-3 rounded-full font-bold">Viên Đỏ (Thức Tỉnh & Thay Đổi)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Viên Thuốc Đỏ (Giáo Án Tập Luyện) -->
+    <section id="red-pill" class="py-16 bg-gray-900 hidden">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl tate-style text-red-600 mb-8 text-center">VIÊN THUỐC ĐỎ: HÀNH TRÌNH THỨC TỈNH</h2>
+            <p class="text-lg max-w-3xl mx-auto mb-12">
+                Chào mừng mày đã chọn đúng. Bây giờ, tao sẽ dạy mày cách tập luyện tại nhà – không cần gym đắt đỏ, chỉ cần ý chí thép. Đây là giáo án cơ bản để mày bắt đầu: xây dựng cơ bắp, đốt mỡ, và phát triển bản thân. Nhớ, mỗi ngày là một trận chiến. Thất bại không phải option.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-black p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl tate-style mb-4">Bài Tập Cơ Bản Tại Nhà</h3>
+                    <ul class="list-disc pl-6">
+                        <li>Hít Đất: 3 hiệp x 15 reps – Xây dựng ngực và vai.</li>
+                        <li>Chống Đẩy Tường: 3 hiệp x 20 reps – Dành cho newbie.</li>
+                        <li>Squat: 4 hiệp x 10 reps – Đùi và mông săn chắc.</li>
+                        <li>Plank: 3 hiệp x 30 giây – Core mạnh mẽ.</li>
+                    </ul>
+                </div>
+                <div class="bg-black p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl tate-style mb-4">Phát Triển Bản Thân</h3>
+                    <ul class="list-disc pl-6">
+                        <li>Đọc sách: "Atomic Habits" – Xây dựng thói quen.</li>
+                        <li>Thiền 10 phút/ngày: Tập trung tinh thần.</li>
+                        <li>Ăn sạch: Protein từ trứng, gà; tránh đồ ăn vặt.</li>
+                        <li>Ngủ đủ 8 tiếng: Recovery là chìa khóa.</li>
+                    </ul>
+                </div>
+                <div class="bg-black p-6 rounded-lg shadow-lg">
+                    <h3 class="text-2xl tate-style mb-4">Lịch Tập Tuần</h3>
+                    <ul class="list-disc pl-6">
+                        <li>Thứ 2-4-6: Tập bodyweight (toàn thân).</li>
+                        <li>Thứ 3-5: Cardio (chạy bộ tại chỗ 20 phút).</li>
+                        <li>Thứ 7: Nghỉ + tự đánh giá tiến bộ.</li>
+                        <li>Chủ Nhật: Planning tuần mới.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <p class="text-xl mb-4">Đây chỉ là khởi đầu. Để có giáo án chi tiết, chuyên sâu (với hình ảnh, video demo, dinh dưỡng cá nhân hóa), mua ebook ngay!</p>
+                <a href="#ebook" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold">Mua Ebook Ngay (200.000 VNĐ)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Mua Ebook -->
+    <section id="ebook" class="py-16 bg-black">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl tate-style text-red-600 mb-8">EBOOK GIÁO ÁN TẬP LUYỆN HOÀN HẢO</h2>
+            <p class="text-lg max-w-2xl mx-auto mb-8">
+                Ebook này là "viên thuốc đỏ" ultimate: 100 trang chi tiết, từ beginner đến advanced. Bao gồm: Giáo án 12 tuần, công thức dinh dưỡng Việt Nam (nguyên liệu dễ mua), mindset Tate-style để vượt qua giới hạn. Mày sẽ trở thành Neo – mạnh mẽ, giàu có, và tự do.
+            </p>
+            <img src="https://source.unsplash.com/random/800x400/?ebook,fitness" alt="Ebook Cover" class="mx-auto mb-8 rounded-lg">
+            <form action="https://your-payment-link.com" method="POST" class="max-w-md mx-auto">
+                <input type="email" placeholder="Email của bạn" class="w-full p-3 mb-4 rounded bg-gray-800 text-white" required>
+                <button type="submit" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold w-full">Mua Ngay & Tải Về (200.000 VNĐ)</button>
+            </form>
+            <p class="mt-4 text-sm">Thanh toán qua Momo/VNPay. Ebook gửi qua email ngay lập tức.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4 bg-gray-900 text-center">
+        <p>&copy; 2025 Matrix Fitness. All rights reserved. Liên hệ: support@matrixfitness.vn</p>
+    </footer>
+
+    <!-- JavaScript cho Interactivity -->
+    <script>
+        function choosePill(color) {
+            if (color === 'blue') {
+                alert('Mày chọn sai rồi. Quay lại ma trận đi, sống cuộc đời tầm thường. Nhưng tao biết mày sẽ quay lại chọn đỏ.');
+            } else {
+                document.getElementById('red-pill').classList.remove('hidden');
+                window.scrollTo({ top: document.getElementById('red-pill').offsetTop, behavior: 'smooth' });
+            }
+        }
+    </script>
+
+</body>
+</html>
