@@ -3,115 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matrix Fitness - Thoát Khỏi Ma Trận, Trở Thành Neo Của Đời Mình</title>
-    <meta name="description" content="Tập luyện tại nhà, phát triển bản thân, truyền động lực kiểu Andrew Tate. Chọn viên thuốc đỏ và thay đổi cuộc đời!">
+    <title>MATRIX FITNESS - BECOME THE CHAMPION</title>
+    <meta name="description" content="Thoát khỏi ma trận, trở thành Neo. Tập luyện tại nhà, phát triển bản thân kiểu Andrew Tate. Chọn red pill và thay đổi cuộc đời!">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
     <style>
         body { background-color: #000; color: #fff; font-family: 'Montserrat', sans-serif; }
+        .uppercase-bold { text-transform: uppercase; font-weight: 700; letter-spacing: 1px; }
         .parallax { background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover; }
-        .tate-style { font-weight: bold; text-transform: uppercase; letter-spacing: 1px; }
-        .pill-button { transition: transform 0.3s; }
-        .pill-button:hover { transform: scale(1.1); }
+        .cta-button { transition: transform 0.3s; background-color: #b91c1c; } /* Red for energy */
+        .cta-button:hover { transform: scale(1.05); background-color: #d97706; } /* Gold hover for luxury */
+        .gold-text { color: #d97706; }
     </style>
 </head>
 <body class="bg-black">
 
     <!-- Header -->
-    <header class="fixed top-0 w-full bg-black bg-opacity-80 py-4 z-10">
+    <header class="fixed top-0 w-full bg-black bg-opacity-90 py-4 z-10">
         <div class="container mx-auto flex justify-between items-center px-4">
-            <h1 class="text-2xl font-bold text-red-600">Matrix Fitness</h1>
-            <nav>
-                <a href="#home" class="mx-2 text-white hover:text-red-600">Trang Chủ</a>
-                <a href="#red-pill" class="mx-2 text-white hover:text-red-600">Viên Thuốc Đỏ</a>
-                <a href="#ebook" class="mx-2 text-white hover:text-red-600">Mua Giáo Án</a>
+            <h1 class="text-3xl uppercase-bold gold-text">Matrix Fitness</h1>
+            <nav class="space-x-4">
+                <a href="#home" class="text-white hover:gold-text uppercase-bold text-sm">Home</a>
+                <a href="#red-pill" class="text-white hover:gold-text uppercase-bold text-sm">The Red Pill</a>
+                <a href="#war-room" class="text-white hover:gold-text uppercase-bold text-sm">The War Room</a>
+                <a href="#ebook" class="text-white hover:gold-text uppercase-bold text-sm">Join The Program</a>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section (Trang Chủ) -->
-    <section id="home" class="h-screen flex items-center justify-center parallax" style="background-image: url('https://source.unsplash.com/random/1920x1080/?matrix,neo');">
-        <div class="text-center px-4">
-            <h2 class="text-5xl tate-style mb-4">Nghe Này, Anh Em Trẻ!</h2>
-            <p class="text-xl max-w-2xl mx-auto leading-relaxed">
-                Tao là Andrew Tate của Việt Nam đây. Mày đang sống trong ma trận – một cuộc đời tầm thường, lười biếng, nghiện game, fast food, và những giấc mơ chết yểu. Tao thấy mày, ngồi đó với cái bụng bia, tài khoản ngân hàng trống rỗng, và không có cô gái nào thèm nhìn. Nhưng tao biết mày muốn hơn thế. Mày muốn cơ bắp săn chắc, sự tự tin ngút trời, và trở thành ông chủ của cuộc đời mình. Như Neo trong Matrix, mày có cơ hội thức tỉnh. Tập luyện không phải là option, nó là mệnh lệnh. Kỷ luật là tự do. Tao sẽ truyền lửa cho mày, dạy mày cách xây dựng body tại nhà, phát triển bản thân từ zero thành hero. Nhưng cuối cùng, lựa chọn là của mày...
+    <!-- Hero Section -->
+    <section id="home" class="h-screen flex items-center justify-center parallax" style="background-image: url('https://source.unsplash.com/random/1920x1080/?matrix,neo,dark');">
+        <div class="text-center px-4 max-w-4xl">
+            <h2 class="text-6xl uppercase-bold gold-text mb-6">Become A Champion</h2>
+            <p class="text-2xl uppercase-bold mb-4">I'm The Tate Of Vietnam - Broke To Billionaire Mindset</p>
+            <p class="text-lg leading-relaxed max-w-2xl mx-auto">
+                Tao lớn lên nghèo khó, bụng đói meo, sống trong ma trận của sự lười biếng và thất bại. Bây giờ, tao là ông chủ - body săn chắc, tinh thần thép, và tự do tài chính. Tao không phải sinh ra như vậy. Tao xây dựng nó. Mày cũng có thể. Dừng nghiện game, fast food, và giấc mơ chết. Tập luyện là chìa khóa. Kỷ luật là tự do. Như Neo, mày có lựa chọn...
             </p>
-            <p class="text-3xl tate-style mt-8">BẠN SẼ LỰA CHỌN VIÊN THUỐC MÀU XANH HAY ĐỎ?</p>
-            <div class="mt-6 flex justify-center space-x-4">
-                <button onclick="choosePill('blue')" class="pill-button bg-blue-600 text-white px-6 py-3 rounded-full font-bold">Viên Xanh (Ở Lại Ma Trận)</button>
-                <button onclick="choosePill('red')" class="pill-button bg-red-600 text-white px-6 py-3 rounded-full font-bold">Viên Đỏ (Thức Tỉnh & Thay Đổi)</button>
+            <p class="text-4xl uppercase-bold gold-text mt-8 mb-6">Will You Take The Blue Pill Or The Red Pill?</p>
+            <div class="flex justify-center space-x-6">
+                <button onclick="choosePill('blue')" class="cta-button text-white px-8 py-4 rounded-full uppercase-bold">Blue Pill (Stay Broke)</button>
+                <button onclick="choosePill('red')" class="cta-button text-white px-8 py-4 rounded-full uppercase-bold">Red Pill (Become Great)</button>
             </div>
         </div>
     </section>
 
-    <!-- Section Viên Thuốc Đỏ (Giáo Án Tập Luyện) -->
-    <section id="red-pill" class="py-16 bg-gray-900 hidden">
+    <!-- The Red Pill Section (Free Training) -->
+    <section id="red-pill" class="py-20 bg-gray-900 hidden">
         <div class="container mx-auto px-4">
-            <h2 class="text-4xl tate-style text-red-600 mb-8 text-center">VIÊN THUỐC ĐỎ: HÀNH TRÌNH THỨC TỈNH</h2>
-            <p class="text-lg max-w-3xl mx-auto mb-12">
-                Chào mừng mày đã chọn đúng. Bây giờ, tao sẽ dạy mày cách tập luyện tại nhà – không cần gym đắt đỏ, chỉ cần ý chí thép. Đây là giáo án cơ bản để mày bắt đầu: xây dựng cơ bắp, đốt mỡ, và phát triển bản thân. Nhớ, mỗi ngày là một trận chiến. Thất bại không phải option.
+            <h2 class="text-5xl uppercase-bold gold-text mb-8 text-center">The Red Pill: Master Your Body & Mind</h2>
+            <p class="text-xl max-w-3xl mx-auto mb-12 text-center">
+                Mày đã chọn đúng. Bây giờ, học từ tao - cách thoát ma trận tại nhà. Không gym đắt đỏ, chỉ cần ý chí. Đây là bí mật cơ bản để xây dựng body, đốt mỡ, và mindset bất bại. 99% đàn ông sẽ không bao giờ biết sức mạnh này.
             </p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-black p-6 rounded-lg shadow-lg">
-                    <h3 class="text-2xl tate-style mb-4">Bài Tập Cơ Bản Tại Nhà</h3>
-                    <ul class="list-disc pl-6">
-                        <li>Hít Đất: 3 hiệp x 15 reps – Xây dựng ngực và vai.</li>
-                        <li>Chống Đẩy Tường: 3 hiệp x 20 reps – Dành cho newbie.</li>
-                        <li>Squat: 4 hiệp x 10 reps – Đùi và mông săn chắc.</li>
-                        <li>Plank: 3 hiệp x 30 giây – Core mạnh mẽ.</li>
+                <div class="bg-black p-8 rounded-lg shadow-lg">
+                    <h3 class="text-3xl uppercase-bold gold-text mb-4">Bodyweight Secrets</h3>
+                    <ul class="list-none space-y-2">
+                        <li class="text-lg">PUSH-UPS: 3 SETS x 15 - BUILD CHEST LIKE STEEL</li>
+                        <li class="text-lg">SQUATS: 4 SETS x 10 - LEGS OF A CHAMPION</li>
+                        <li class="text-lg">PLANK: HOLD 30s - CORE UNBREAKABLE</li>
                     </ul>
                 </div>
-                <div class="bg-black p-6 rounded-lg shadow-lg">
-                    <h3 class="text-2xl tate-style mb-4">Phát Triển Bản Thân</h3>
-                    <ul class="list-disc pl-6">
-                        <li>Đọc sách: "Atomic Habits" – Xây dựng thói quen.</li>
-                        <li>Thiền 10 phút/ngày: Tập trung tinh thần.</li>
-                        <li>Ăn sạch: Protein từ trứng, gà; tránh đồ ăn vặt.</li>
-                        <li>Ngủ đủ 8 tiếng: Recovery là chìa khóa.</li>
+                <div class="bg-black p-8 rounded-lg shadow-lg">
+                    <h3 class="text-3xl uppercase-bold gold-text mb-4">Mindset Mastery</h3>
+                    <ul class="list-none space-y-2">
+                        <li class="text-lg">READ DAILY: ATOMIC HABITS - FORM DISCIPLINE</li>
+                        <li class="text-lg">MEDITATE 10 MIN: FOCUS LIKE A LASER</li>
+                        <li class="text-lg">EAT CLEAN: PROTEIN FIRST - NO JUNK</li>
                     </ul>
                 </div>
-                <div class="bg-black p-6 rounded-lg shadow-lg">
-                    <h3 class="text-2xl tate-style mb-4">Lịch Tập Tuần</h3>
-                    <ul class="list-disc pl-6">
-                        <li>Thứ 2-4-6: Tập bodyweight (toàn thân).</li>
-                        <li>Thứ 3-5: Cardio (chạy bộ tại chỗ 20 phút).</li>
-                        <li>Thứ 7: Nghỉ + tự đánh giá tiến bộ.</li>
-                        <li>Chủ Nhật: Planning tuần mới.</li>
+                <div class="bg-black p-8 rounded-lg shadow-lg">
+                    <h3 class="text-3xl uppercase-bold gold-text mb-4">Weekly Battle Plan</h3>
+                    <ul class="list-none space-y-2">
+                        <li class="text-lg">MON-WED-FRI: FULL BODY WAR</li>
+                        <li class="text-lg">TUE-THU: CARDIO ATTACK</li>
+                        <li class="text-lg">SAT: REST & REFLECT</li>
                     </ul>
                 </div>
             </div>
             <div class="text-center mt-12">
-                <p class="text-xl mb-4">Đây chỉ là khởi đầu. Để có giáo án chi tiết, chuyên sâu (với hình ảnh, video demo, dinh dưỡng cá nhân hóa), mua ebook ngay!</p>
-                <a href="#ebook" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold">Mua Ebook Ngay (200.000 VNĐ)</a>
+                <p class="text-2xl uppercase-bold mb-6">This Is Just The Start. Unlock The Full Program.</p>
+                <a href="#ebook" class="cta-button text-white px-10 py-5 rounded-full uppercase-bold">Join Now</a>
             </div>
         </div>
     </section>
 
-    <!-- Section Mua Ebook -->
-    <section id="ebook" class="py-16 bg-black">
+    <!-- The War Room Section (Community Tease) -->
+    <section id="war-room" class="py-20 bg-black">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-4xl tate-style text-red-600 mb-8">EBOOK GIÁO ÁN TẬP LUYỆN HOÀN HẢO</h2>
-            <p class="text-lg max-w-2xl mx-auto mb-8">
-                Ebook này là "viên thuốc đỏ" ultimate: 100 trang chi tiết, từ beginner đến advanced. Bao gồm: Giáo án 12 tuần, công thức dinh dưỡng Việt Nam (nguyên liệu dễ mua), mindset Tate-style để vượt qua giới hạn. Mày sẽ trở thành Neo – mạnh mẽ, giàu có, và tự do.
+            <h2 class="text-5xl uppercase-bold gold-text mb-8">The War Room: Brotherhood Of Winners</h2>
+            <p class="text-xl max-w-3xl mx-auto mb-8">
+                Tham gia cộng đồng đàn ông thực thụ - nơi tao chia sẻ bí mật để spark genius mày. Không phải cho kẻ yếu. Chỉ dành cho những ai sẵn sàng chiến đấu, kiếm tiền, và thống trị cuộc đời.
             </p>
-            <img src="https://source.unsplash.com/random/800x400/?ebook,fitness" alt="Ebook Cover" class="mx-auto mb-8 rounded-lg">
-            <form action="https://your-payment-link.com" method="POST" class="max-w-md mx-auto">
-                <input type="email" placeholder="Email của bạn" class="w-full p-3 mb-4 rounded bg-gray-800 text-white" required>
-                <button type="submit" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold w-full">Mua Ngay & Tải Về (200.000 VNĐ)</button>
-            </form>
-            <p class="mt-4 text-sm">Thanh toán qua Momo/VNPay. Ebook gửi qua email ngay lập tức.</p>
+            <a href="#ebook" class="cta-button text-white px-10 py-5 rounded-full uppercase-bold">Enter The War Room</a>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="py-4 bg-gray-900 text-center">
-        <p>&copy; 2025 Matrix Fitness. All rights reserved. Liên hệ: support@matrixfitness.vn</p>
+    <!-- Ebook/Program Section -->
+    <section id="ebook" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-5xl uppercase-bold gold-text mb-8">The Real Program: Red Pill Ebook</h2>
+            <p class="text-xl max-w-3xl mx-auto mb-8">
+                Nếu mày kiếm dưới 10 triệu/tháng và body yếu ớt, chương trình này sẽ fix hết. 200.000+ trang kiến thức từ millionaire thực thụ: Giáo án 12 tuần, dinh dưỡng VN, mindset Tate. Trở thành Neo - mạnh mẽ, giàu có.
+            </p>
+            <img src="https://source.unsplash.com/random/800x400/?ebook,fitness,dark" alt="Ebook Cover" class="mx-auto mb-8 rounded-lg shadow-lg">
+            <form action="https://your-payment-link.com" method="POST" class="max-w-md mx-auto">
+                <input type="email" placeholder="ENTER YOUR EMAIL" class="w-full p-4 mb-4 rounded bg-gray-800 text-white uppercase-bold" required>
+                <button type="submit" class="cta-button text-white px-10 py-5 rounded-full uppercase-bold w-full">Join & Download (200.000 VNĐ)</button>
+            </form>
+            <p class="mt-4 text-sm uppercase">Pay via Momo/VNPay. Instant Access. Exclusive Content Weekly.</p>
+        </div>
+    </section>
+
+    <!-- Newsletter Footer -->
+    <footer class="py-8 bg-black text-center">
+        <h3 class="text-3xl uppercase-bold gold-text mb-4">The Tate Newsletter</h3>
+        <p class="text-lg mb-4">Get Weekly Wisdom - Exclusive Tips To Level Up.</p>
+        <form class="max-w-md mx-auto">
+            <input type="email" placeholder="YOUR EMAIL" class="w-full p-4 mb-4 rounded bg-gray-800 text-white uppercase-bold">
+            <button type="submit" class="cta-button text-white px-10 py-4 rounded-full uppercase-bold w-full">Subscribe</button>
+        </form>
+        <p class="mt-6 text-sm">&copy; 2025 Matrix Fitness. All Rights Reserved.</p>
     </footer>
 
-    <!-- JavaScript cho Interactivity -->
+    <!-- JavaScript -->
     <script>
         function choosePill(color) {
             if (color === 'blue') {
-                alert('Mày chọn sai rồi. Quay lại ma trận đi, sống cuộc đời tầm thường. Nhưng tao biết mày sẽ quay lại chọn đỏ.');
+                alert('WRONG CHOICE. STAY IN THE MATRIX. BUT YOU'LL BE BACK.');
             } else {
                 document.getElementById('red-pill').classList.remove('hidden');
                 window.scrollTo({ top: document.getElementById('red-pill').offsetTop, behavior: 'smooth' });
